@@ -162,3 +162,17 @@ site/playground-licenses.txt
 *.pt
 *.pth
 *.safetensors
+*.pt
+*.pth
+*.safetensors
+.env
+.env
+data/
+models/
+*.bin
+*.safetensors
+*.pt
+*.onnx
+*.parquet
+runs/
+prof.out
